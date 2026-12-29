@@ -1,0 +1,34 @@
+{
+  "name": "Feliz Navidad, Aldana",
+  "short_name": "Navidad Aldana",
+  "description": "Una tarjeta de Navidad para Aldana (Kitty): gracias por ser la mejor.",
+  "lang": "es",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050d1f",
+  "theme_color": "#06142e",
+  "categories": ["lifestyle", "entertainment"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

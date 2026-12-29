@@ -1,0 +1,14 @@
+# Local Netlify folder
+.netlify
+
+# Local Vercel folder
+.vercel
+
+# Build output
+dist
+
+# Dependencies
+node_modules
+
+# Agent/tooling local state
+.opencode
